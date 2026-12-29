@@ -90,8 +90,6 @@ def signup():
 
         if not password:
             errors.append("Password is required.")
-        elif len(password) < 8:
-            errors.append("Password must be at least 8 characters.")
 
         if errors:
             for error in errors:
