@@ -1,5 +1,7 @@
 # 🧠 SmartHireAI
 
+Live : https://smarthire-ai-oq9j.onrender.com/
+
 An AI-powered HR Recruitment Platform that parses resumes, compares them against a job
 description using NLP and a rule-based expert system, ranks candidates, and generates
 downloadable reports — all through a clean, modern Flask web interface.
