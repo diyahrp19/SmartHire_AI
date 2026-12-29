@@ -1,7 +1,7 @@
 /**
  * app.js
  * ------
- * Custom JavaScript for the AI Resume Screening System.
+ * Custom JavaScript for the SmartHire AI System.
  * Handles: Chart.js initialization, sidebar interactions, form enhancements,
  * dashboard auto-refresh polling, and real-time activity updates.
  */

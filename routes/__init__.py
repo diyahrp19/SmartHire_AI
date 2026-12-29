@@ -1,2 +1,2 @@
-# routes package - Flask Blueprints for AI Resume Screening System
+# routes package - Flask Blueprints for SmartHire AI System
 

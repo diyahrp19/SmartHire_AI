@@ -1,7 +1,7 @@
 """
 config.py
 ---------
-Application configuration for the Flask-based AI Resume Screening System.
+Application configuration for the Flask-based SmartHire AI System.
 """
 
 import os

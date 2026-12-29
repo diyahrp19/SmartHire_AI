@@ -755,3 +755,159 @@
 [2026-07-29 15:19:45] INFO [werkzeug] 127.0.0.1 - - [29/Jul/2026 15:19:45] "GET /api/kpis HTTP/1.1" 200 -
 [2026-07-29 15:19:50] INFO [werkzeug] 127.0.0.1 - - [29/Jul/2026 15:19:50] "GET /api/kpis HTTP/1.1" 200 -
 [2026-07-29 15:20:50] INFO [werkzeug] 127.0.0.1 - - [29/Jul/2026 15:20:50] "GET /api/kpis HTTP/1.1" 200 -
+[2026-12-29 15:14:45] INFO [app] Logging initialized.
+[2026-12-29 15:14:45] INFO [app] Database initialized successfully.
+[2026-12-29 15:14:45] INFO [app] Auth database initialized successfully.
+[2026-12-29 15:14:58] INFO [app] Logging initialized.
+[2026-12-29 15:14:58] INFO [app] Database initialized successfully.
+[2026-12-29 15:14:58] INFO [app] Auth database initialized successfully.
+[2026-12-29 15:15:06] INFO [app] spaCy NER model loaded successfully.
+[2026-12-29 15:15:06] INFO [werkzeug] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.21.78.119:5000
+[2026-12-29 15:15:06] INFO [werkzeug] [33mPress CTRL+C to quit[0m
+[2026-12-29 15:15:06] INFO [werkzeug]  * Restarting with watchdog (windowsapi)
+[2026-12-29 15:15:06] INFO [app] Logging initialized.
+[2026-12-29 15:15:06] INFO [app] Database initialized successfully.
+[2026-12-29 15:15:06] INFO [app] Auth database initialized successfully.
+[2026-12-29 15:15:13] INFO [app] spaCy NER model loaded successfully.
+[2026-12-29 15:15:13] WARNING [werkzeug]  * Debugger is active!
+[2026-12-29 15:15:13] INFO [werkzeug]  * Debugger PIN: 113-258-899
+[2026-12-29 15:15:13] INFO [werkzeug] 127.0.0.1 - - [29/Dec/2026 15:15:13] "GET / HTTP/1.1" 200 -
+[2026-12-29 15:15:13] INFO [werkzeug] 127.0.0.1 - - [29/Dec/2026 15:15:13] "GET /static/css/style.css HTTP/1.1" 200 -
+[2026-12-29 15:15:13] INFO [werkzeug] 127.0.0.1 - - [29/Dec/2026 15:15:13] "GET /static/js/app.js HTTP/1.1" 200 -
+[2026-12-29 15:15:26] INFO [werkzeug] 127.0.0.1 - - [29/Dec/2026 15:15:26] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+[2026-12-29 15:15:44] INFO [werkzeug] 127.0.0.1 - - [29/Dec/2026 15:15:44] "GET / HTTP/1.1" 200 -
+[2026-12-29 15:15:44] INFO [werkzeug] 127.0.0.1 - - [29/Dec/2026 15:15:44] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+[2026-12-29 15:15:44] INFO [werkzeug] 127.0.0.1 - - [29/Dec/2026 15:15:44] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+[2026-12-29 15:15:53] INFO [werkzeug] 127.0.0.1 - - [29/Dec/2026 15:15:53] "GET / HTTP/1.1" 200 -
+[2026-12-29 15:15:53] INFO [werkzeug] 127.0.0.1 - - [29/Dec/2026 15:15:53] "GET /static/css/style.css HTTP/1.1" 200 -
+[2026-12-29 15:15:53] INFO [werkzeug] 127.0.0.1 - - [29/Dec/2026 15:15:53] "GET /static/js/app.js HTTP/1.1" 200 -
+[2026-12-29 15:15:56] INFO [werkzeug] 127.0.0.1 - - [29/Dec/2026 15:15:56] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+[2026-12-29 15:16:07] INFO [werkzeug]  * Detected change in 'D:\\Diya\\Project_Diya\\SmartHire_AI\\config.py', reloading
+[2026-12-29 15:16:08] INFO [werkzeug]  * Restarting with watchdog (windowsapi)
+[2026-12-29 15:16:08] INFO [app] Logging initialized.
+[2026-12-29 15:16:08] INFO [app] Database initialized successfully.
+[2026-12-29 15:16:08] INFO [app] Auth database initialized successfully.
+[2026-12-29 15:16:15] INFO [app] spaCy NER model loaded successfully.
+[2026-12-29 15:16:15] WARNING [werkzeug]  * Debugger is active!
+[2026-12-29 15:16:15] INFO [werkzeug]  * Debugger PIN: 113-258-899
+[2026-12-29 15:16:29] INFO [werkzeug]  * Detected change in 'D:\\Diya\\Project_Diya\\SmartHire_AI\\config.py', reloading
+[2026-12-29 15:16:30] INFO [werkzeug]  * Restarting with watchdog (windowsapi)
+[2026-12-29 15:16:31] INFO [app] Logging initialized.
+[2026-12-29 15:16:31] INFO [app] Database initialized successfully.
+[2026-12-29 15:16:31] INFO [app] Auth database initialized successfully.
+[2026-12-29 15:16:40] INFO [app] spaCy NER model loaded successfully.
+[2026-12-29 15:16:40] WARNING [werkzeug]  * Debugger is active!
+[2026-12-29 15:16:40] INFO [werkzeug]  * Debugger PIN: 113-258-899
+[2026-12-29 15:16:40] INFO [werkzeug] 127.0.0.1 - - [29/Dec/2026 15:16:40] "GET / HTTP/1.1" 200 -
+[2026-12-29 15:16:40] INFO [werkzeug] 127.0.0.1 - - [29/Dec/2026 15:16:40] "GET /static/css/style.css HTTP/1.1" 200 -
+[2026-12-29 15:16:40] INFO [werkzeug] 127.0.0.1 - - [29/Dec/2026 15:16:40] "GET /static/js/app.js HTTP/1.1" 200 -
+[2026-12-29 15:16:43] INFO [werkzeug]  * Detected change in 'C:\\Users\\Hiren Patel\\anaconda3\\Lib\\site-packages\\django\\apps\\config.py', reloading
+[2026-12-29 15:16:44] INFO [werkzeug]  * Restarting with watchdog (windowsapi)
+[2026-12-29 15:16:44] INFO [app] Logging initialized.
+[2026-12-29 15:16:44] INFO [app] Database initialized successfully.
+[2026-12-29 15:16:44] INFO [app] Auth database initialized successfully.
+[2026-12-29 15:16:52] INFO [app] spaCy NER model loaded successfully.
+[2026-12-29 15:16:52] WARNING [werkzeug]  * Debugger is active!
+[2026-12-29 15:16:52] INFO [werkzeug]  * Debugger PIN: 113-258-899
+[2026-12-29 15:16:52] INFO [werkzeug] 127.0.0.1 - - [29/Dec/2026 15:16:52] "GET / HTTP/1.1" 200 -
+[2026-12-29 15:16:52] INFO [werkzeug] 127.0.0.1 - - [29/Dec/2026 15:16:52] "GET / HTTP/1.1" 200 -
+[2026-12-29 15:16:52] INFO [werkzeug] 127.0.0.1 - - [29/Dec/2026 15:16:52] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+[2026-12-29 15:16:52] INFO [werkzeug] 127.0.0.1 - - [29/Dec/2026 15:16:52] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+[2026-12-29 15:16:53] INFO [werkzeug]  * Detected change in 'C:\\Users\\Hiren Patel\\anaconda3\\Lib\\site-packages\\sympy\\matrices\\exceptions.py', reloading
+[2026-12-29 15:16:53] INFO [werkzeug]  * Restarting with watchdog (windowsapi)
+[2026-12-29 15:16:54] INFO [app] Logging initialized.
+[2026-12-29 15:16:54] INFO [app] Database initialized successfully.
+[2026-12-29 15:16:54] INFO [app] Auth database initialized successfully.
+[2026-12-29 15:17:01] INFO [app] spaCy NER model loaded successfully.
+[2026-12-29 15:17:01] WARNING [werkzeug]  * Debugger is active!
+[2026-12-29 15:17:01] INFO [werkzeug]  * Debugger PIN: 113-258-899
+[2026-12-29 15:17:01] INFO [werkzeug]  * Detected change in 'C:\\Users\\Hiren Patel\\anaconda3\\Lib\\site-packages\\json5\\lib.py', reloading
+[2026-12-29 15:17:02] INFO [werkzeug]  * Restarting with watchdog (windowsapi)
+[2026-12-29 15:17:02] INFO [app] Logging initialized.
+[2026-12-29 15:17:02] INFO [app] Database initialized successfully.
+[2026-12-29 15:17:02] INFO [app] Auth database initialized successfully.
+[2026-12-29 15:17:10] INFO [app] spaCy NER model loaded successfully.
+[2026-12-29 15:17:10] WARNING [werkzeug]  * Debugger is active!
+[2026-12-29 15:17:10] INFO [werkzeug]  * Debugger PIN: 113-258-899
+[2026-12-29 15:17:10] INFO [werkzeug]  * Detected change in 'C:\\Users\\Hiren Patel\\anaconda3\\Lib\\site-packages\\scipy\\version.py', reloading
+[2026-12-29 15:17:10] INFO [werkzeug]  * Restarting with watchdog (windowsapi)
+[2026-12-29 15:17:11] INFO [app] Logging initialized.
+[2026-12-29 15:17:11] INFO [app] Database initialized successfully.
+[2026-12-29 15:17:11] INFO [app] Auth database initialized successfully.
+[2026-12-29 15:17:18] INFO [app] spaCy NER model loaded successfully.
+[2026-12-29 15:17:18] WARNING [werkzeug]  * Debugger is active!
+[2026-12-29 15:17:18] INFO [werkzeug]  * Debugger PIN: 113-258-899
+[2026-12-29 15:17:18] INFO [werkzeug]  * Detected change in 'C:\\Users\\Hiren Patel\\anaconda3\\Lib\\site-packages\\transformers\\models\\eomt\\__init__.py', reloading
+[2026-12-29 15:17:19] INFO [werkzeug]  * Restarting with watchdog (windowsapi)
+[2026-12-29 15:17:19] INFO [app] Logging initialized.
+[2026-12-29 15:17:19] INFO [app] Database initialized successfully.
+[2026-12-29 15:17:19] INFO [app] Auth database initialized successfully.
+[2026-12-29 15:17:26] INFO [app] spaCy NER model loaded successfully.
+[2026-12-29 15:17:26] WARNING [werkzeug]  * Debugger is active!
+[2026-12-29 15:17:26] INFO [werkzeug]  * Debugger PIN: 113-258-899
+[2026-12-29 15:17:26] INFO [werkzeug]  * Detected change in 'C:\\Users\\Hiren Patel\\anaconda3\\Lib\\site-packages\\transformers\\models\\pp_doclayout_v3\\modeling_pp_doclayout_v3.py', reloading
+[2026-12-29 15:17:27] INFO [werkzeug]  * Restarting with watchdog (windowsapi)
+[2026-12-29 15:17:27] INFO [app] Logging initialized.
+[2026-12-29 15:17:27] INFO [app] Database initialized successfully.
+[2026-12-29 15:17:27] INFO [app] Auth database initialized successfully.
+[2026-12-29 15:17:35] INFO [app] spaCy NER model loaded successfully.
+[2026-12-29 15:17:35] WARNING [werkzeug]  * Debugger is active!
+[2026-12-29 15:17:35] INFO [werkzeug]  * Debugger PIN: 113-258-899
+[2026-12-29 15:28:30] INFO [werkzeug]  * Detected change in 'C:\\Users\\Hiren Patel\\anaconda3\\Lib\\site-packages\\flask\\sansio\\app.py', reloading
+[2026-12-29 15:28:31] INFO [werkzeug]  * Restarting with watchdog (windowsapi)
+[2026-12-29 15:28:32] INFO [app] Logging initialized.
+[2026-12-29 15:28:32] INFO [app] Database initialized successfully.
+[2026-12-29 15:28:32] INFO [app] Auth database initialized successfully.
+[2026-12-29 15:28:40] INFO [app] spaCy NER model loaded successfully.
+[2026-12-29 15:28:40] WARNING [werkzeug]  * Debugger is active!
+[2026-12-29 15:28:40] INFO [werkzeug]  * Debugger PIN: 113-258-899
+[2026-12-29 15:29:07] INFO [werkzeug] 127.0.0.1 - - [29/Dec/2026 15:29:07] "GET / HTTP/1.1" 200 -
+[2026-12-29 15:29:07] INFO [werkzeug] 127.0.0.1 - - [29/Dec/2026 15:29:07] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+[2026-12-29 15:29:07] INFO [werkzeug] 127.0.0.1 - - [29/Dec/2026 15:29:07] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+[2026-12-29 15:29:08] INFO [werkzeug] 127.0.0.1 - - [29/Dec/2026 15:29:08] "GET / HTTP/1.1" 200 -
+[2026-12-29 15:29:08] INFO [werkzeug] 127.0.0.1 - - [29/Dec/2026 15:29:08] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+[2026-12-29 15:29:08] INFO [werkzeug] 127.0.0.1 - - [29/Dec/2026 15:29:08] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+[2026-12-29 15:29:14] INFO [werkzeug] 127.0.0.1 - - [29/Dec/2026 15:29:14] "GET / HTTP/1.1" 200 -
+[2026-12-29 15:29:14] INFO [werkzeug] 127.0.0.1 - - [29/Dec/2026 15:29:14] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+[2026-12-29 15:29:14] INFO [werkzeug] 127.0.0.1 - - [29/Dec/2026 15:29:14] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+[2026-12-29 15:29:14] INFO [werkzeug] 127.0.0.1 - - [29/Dec/2026 15:29:14] "GET / HTTP/1.1" 200 -
+[2026-12-29 15:29:14] INFO [werkzeug] 127.0.0.1 - - [29/Dec/2026 15:29:14] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+[2026-12-29 15:29:14] INFO [werkzeug] 127.0.0.1 - - [29/Dec/2026 15:29:14] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+[2026-12-29 15:29:14] INFO [werkzeug] 127.0.0.1 - - [29/Dec/2026 15:29:14] "GET / HTTP/1.1" 200 -
+[2026-12-29 15:29:14] INFO [werkzeug] 127.0.0.1 - - [29/Dec/2026 15:29:14] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+[2026-12-29 15:29:14] INFO [werkzeug] 127.0.0.1 - - [29/Dec/2026 15:29:14] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+[2026-12-29 15:30:03] INFO [werkzeug]  * Detected change in 'D:\\Diya\\Project_Diya\\SmartHire_AI\\config.py', reloading
+[2026-12-29 15:30:04] INFO [werkzeug]  * Restarting with watchdog (windowsapi)
+[2026-12-29 15:30:05] INFO [app] Logging initialized.
+[2026-12-29 15:30:05] INFO [app] Database initialized successfully.
+[2026-12-29 15:30:05] INFO [app] Auth database initialized successfully.
+[2026-12-29 15:30:12] INFO [app] spaCy NER model loaded successfully.
+[2026-12-29 15:30:12] WARNING [werkzeug]  * Debugger is active!
+[2026-12-29 15:30:12] INFO [werkzeug]  * Debugger PIN: 113-258-899
+[2026-12-29 15:30:12] INFO [werkzeug] 127.0.0.1 - - [29/Dec/2026 15:30:12] "GET / HTTP/1.1" 200 -
+[2026-12-29 15:30:12] INFO [werkzeug] 127.0.0.1 - - [29/Dec/2026 15:30:12] "GET / HTTP/1.1" 200 -
+[2026-12-29 15:30:12] INFO [werkzeug] 127.0.0.1 - - [29/Dec/2026 15:30:12] "GET / HTTP/1.1" 200 -
+[2026-12-29 15:30:12] INFO [werkzeug] 127.0.0.1 - - [29/Dec/2026 15:30:12] "GET / HTTP/1.1" 200 -
+[2026-12-29 15:30:12] INFO [werkzeug] 127.0.0.1 - - [29/Dec/2026 15:30:12] "GET / HTTP/1.1" 200 -
+[2026-12-29 15:30:54] INFO [app] Logging initialized.
+[2026-12-29 15:30:54] INFO [app] Database initialized successfully.
+[2026-12-29 15:30:54] INFO [app] Auth database initialized successfully.
+[2026-12-29 15:31:01] INFO [app] spaCy NER model loaded successfully.
+[2026-12-29 15:31:01] INFO [werkzeug] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.21.78.119:5000
+[2026-12-29 15:31:01] INFO [werkzeug] [33mPress CTRL+C to quit[0m
+[2026-12-29 15:31:01] INFO [werkzeug]  * Restarting with watchdog (windowsapi)
+[2026-12-29 15:31:02] INFO [app] Logging initialized.
+[2026-12-29 15:31:02] INFO [app] Database initialized successfully.
+[2026-12-29 15:31:02] INFO [app] Auth database initialized successfully.
+[2026-12-29 15:31:08] INFO [app] spaCy NER model loaded successfully.
+[2026-12-29 15:31:08] WARNING [werkzeug]  * Debugger is active!
+[2026-12-29 15:31:08] INFO [werkzeug]  * Debugger PIN: 113-258-899
+[2026-12-29 15:31:08] INFO [werkzeug] 127.0.0.1 - - [29/Dec/2026 15:31:08] "GET / HTTP/1.1" 200 -
+[2026-12-29 15:31:08] INFO [werkzeug] 127.0.0.1 - - [29/Dec/2026 15:31:08] "GET /static/css/style.css HTTP/1.1" 200 -
+[2026-12-29 15:31:08] INFO [werkzeug] 127.0.0.1 - - [29/Dec/2026 15:31:08] "GET /static/js/app.js HTTP/1.1" 200 -

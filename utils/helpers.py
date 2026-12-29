@@ -1,7 +1,7 @@
 """
 helpers.py
 ----------
-Shared utilities for the Flask-based AI Resume Screening System.
+Shared utilities for the Flask-based SmartHire AI System.
 
 Contains:
   - Activity logging helper for session-based and DB activity tracking

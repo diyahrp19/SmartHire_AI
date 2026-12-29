@@ -120,7 +120,7 @@ def generate_pdf(candidates: List[dict], job: dict) -> bytes:
     small = ParagraphStyle("small", parent=styles["Normal"], fontSize=9, leading=12)
 
     elements = []
-    elements.append(Paragraph("AI Resume Screening Report", title_style))
+    elements.append(Paragraph("SmartHire AIReport", title_style))
     elements.append(Paragraph(
         f"Job Title: <b>{job.get('title', 'N/A')}</b> | Department: {job.get('department', 'N/A')} "
         f"| Location: {job.get('location', 'N/A')}", normal

@@ -1,7 +1,7 @@
 """
 app.py
 ------
-Flask application factory for the AI Resume Screening System.
+Flask application factory for the SmartHire AI System.
 Loads NLP models once at startup, registers blueprints, and
 initializes the database.
 """
